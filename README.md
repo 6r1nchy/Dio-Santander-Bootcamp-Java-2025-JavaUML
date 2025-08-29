@@ -1,18 +1,7 @@
-## Getting Started
+# Diagramas UML para Orientação a Objetos com Java
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+> Terceiro desafio do bootcamp de Java da DIO/Santander.
 
-## Folder Structure
+O desafio proposto é criar um diagrama UML para um sistema que modele um smartphone, especificamente um iPhone, utilizando os conceitos de orientação a objetos em Java.
 
-The workspace contains two folders by default, where:
-
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+As informações e detalhamentos pode ser lidos em `src/UML.md`.
